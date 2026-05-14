@@ -1,28 +1,17 @@
-# 🍔 Hamburgueria - Website
+# 🍔 Burguer House
 
-Um site simples e moderno para uma hamburgueria fictícia em São Paulo.  
-O projeto apresenta informações sobre o restaurante, cardápio, história e formas de contato, além de botões de ação para pedidos via WhatsApp.
+Site institucional da hamburgueria **Burguer House**, desenvolvido em HTML e CSS para apresentar cardápio, história e informações de contato.
 
----
+## 🚀 Tecnologias
+- HTML5
+- CSS 
 
-## 🚀 Funcionalidades
+## 📂 Estrutura
+- `index.html` → Página principal
+- `styles.css` → Estilos do site
 
-- **Página inicial (Hero Section):** Destaque para o slogan e chamada para ação.
-- **Cardápio:** Lista de hambúrgueres com imagens, descrições e preços.
-- **Sobre:** História da hamburgueria e diferenciais.
-- **Contato:** Informações de endereço, telefone e redes sociais.
-- **Botões de pedido:** Links diretos para WhatsApp com mensagem pré-definida.
-
----
-
-## 🛠️ Tecnologias utilizadas
-
-- **HTML5** para estruturação
-- **CSS3** (a ser adicionado) para estilização e responsividade
-- **Unsplash** para imagens ilustrativas
-- **WhatsApp API** para pedidos rápidos
-
----
-
-## 📂 Estrutura do projeto
-
+## 🎨 Funcionalidades
+- Página inicial com slogan e chamada para ação
+- Cardápio com opções de hambúrgueres e botão de pedido via WhatsApp
+- Seção "Sobre" com história da hamburgueria
+- Rodapé com horário, contato e redes sociais
